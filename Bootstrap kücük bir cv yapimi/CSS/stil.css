@@ -1,0 +1,20 @@
+nav{
+    padding: 20px;
+    opacity: 0.9;
+    background-color: rgb(44 62 80);
+}
+
+
+
+
+.drawer-body{
+   justify-content: flex-end;
+}
+
+.navbar-brand{
+    font-size: 30px;
+}
+nav a{
+    color: white;
+}
+
